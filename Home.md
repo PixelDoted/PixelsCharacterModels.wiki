@@ -1,3 +1,7 @@
+curseforge (https://www.curseforge.com/minecraft/mc-mods/pixels-character-models)
+
+modrinth (https://modrinth.com/mod/pixels-character-models)
+
 Features: {
 HD Skins (needs website image link)
 Scaling,
