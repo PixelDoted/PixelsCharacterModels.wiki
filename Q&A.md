@@ -1,0 +1,20 @@
+Will this mod be ported to 1.11 or older?
+No
+
+Can I post this mod to {Mod Publishing site}?
+No
+
+Can I put this mod in a modpack?
+Yes
+
+Can I make an addon for this mod?
+Yes (Pixel's Character Models has no built in addon system)
+
+I'm having a crash on Fabric what should I do?
+Try updating to Java 16, Update you're Fabric Version, if this doesn't fix it use discord or create an issue on github
+
+I'm having a crash on Forge what should I do?
+Try updating you're Forge Version, if this doesn't fix it use discord or create an issue on github
+
+Can you add compatibility for {Mod-Name-Here}?
+Probably (no promises)
