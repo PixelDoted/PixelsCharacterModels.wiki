@@ -11,6 +11,7 @@ Can I make an addon for this mod?
 Yes (with credit)[Pixel's Character Models has no built in addon system]
 
 I'm having a crash on Fabric what should I do?
+Remove pehkui and offlineskins if there in your mods folder,
 Try updating to Java 16, Update you're Fabric Version, if this doesn't fix it use discord or create an issue on github
 
 I'm having a crash on Forge what should I do?
