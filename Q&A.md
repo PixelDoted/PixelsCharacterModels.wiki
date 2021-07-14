@@ -19,3 +19,6 @@ Try updating you're Forge Version, if this doesn't fix it use discord or create 
 
 Can you add compatibility for {Mod-Name-Here}?
 Probably (no promises)
+
+What version of Pixel's Character Models would you recommend using?
+the newest version on Fabric
