@@ -3,3 +3,11 @@
 (!) Work In Progress
 
 You can open PCM's preset menu by pressing "R"
+
+## How to create a preset
+
+## How to create an Animation
+
+## How to create a Custom Part (Cube)
+
+## How to create a Custom Part (Mesh)
